@@ -1,0 +1,17 @@
+node_modules
+__pycache__
+.git
+db/*.db
+.env
+*.pyc
+frontend/out
+frontend/.next
+backend/.venv
+.venv
+.pytest_cache
+.ruff_cache
+.coverage
+htmlcov
+*.egg-info
+.claude
+planning

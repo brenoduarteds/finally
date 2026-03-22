@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --color-terminal: #0d1117;
+  --color-panel: #161b22;
+  --color-panel-border: #30363d;
+  --color-text-primary: #e6edf3;
+  --color-text-secondary: #8b949e;
+  --color-accent-yellow: #ecad0a;
+  --color-accent-blue: #209dd7;
+  --color-accent-purple: #753991;
+  --color-profit: #3fb950;
+  --color-loss: #f85149;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0d1117;
+  color: #e6edf3;
+}
+
+.price-flash-up {
+  background-color: rgba(63, 185, 80, 0.3);
+  transition: background-color 0.5s ease;
+}
+
+.price-flash-down {
+  background-color: rgba(248, 81, 73, 0.3);
+  transition: background-color 0.5s ease;
+}
+
+.price-flash-none {
+  background-color: transparent;
+  transition: background-color 0.5s ease;
+}

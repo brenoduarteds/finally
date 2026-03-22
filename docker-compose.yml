@@ -1,0 +1,12 @@
+services:
+  finally:
+    build: .
+    ports:
+      - "8003:8003"
+    volumes:
+      - finally-data:/app/db
+    env_file:
+      - .env
+
+volumes:
+  finally-data:

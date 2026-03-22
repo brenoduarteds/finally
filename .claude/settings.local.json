@@ -17,7 +17,24 @@
       "Bash(claude auth:*)",
       "Bash(claude auth whoami:*)",
       "Bash(python3:*)",
-      "Bash(ls:*)"
+      "Bash(ls:*)",
+      "Bash(uv sync:*)",
+      "Bash(uv run:*)",
+      "Bash(WORKTREE=\"C:/Users/breno/OneDrive/Documentos/01. Projetos/AI/finally/.claude/worktrees/agent-a6c117e4\")",
+      "Bash(MAIN=\"C:/Users/breno/OneDrive/Documentos/01. Projetos/AI/finally\")",
+      "Bash(cp -r \"$WORKTREE/backend/app/db\" \"$MAIN/backend/app/db\")",
+      "Bash(cp -r \"$WORKTREE/backend/tests/db\" \"$MAIN/backend/tests/db\")",
+      "Bash(cp \"$WORKTREE/backend/pyproject.toml\" \"$MAIN/backend/pyproject.toml\")",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(for f:*)",
+      "Bash(do echo:*)",
+      "Read(//c/Users/breno/OneDrive/Documentos/01. Projetos/AI/finally/**)",
+      "Bash(done)",
+      "Bash(uv add:*)",
+      "Bash(rm -rf \"C:/Users/breno/OneDrive/Documentos/01. Projetos/AI/finally/.claude/worktrees/agent-a67c2d20/frontend\")",
+      "Bash(cp -r \"C:/Users/breno/OneDrive/Documentos/01. Projetos/AI/finally/frontend\" \"C:/Users/breno/OneDrive/Documentos/01. Projetos/AI/finally/.claude/worktrees/agent-a67c2d20/frontend\")",
+      "Bash(mkdir:*)"
     ]
   },
   "sandbox": {
